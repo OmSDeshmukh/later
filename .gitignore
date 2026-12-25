@@ -3,3 +3,4 @@ build/
 *.zip
 LOG.md
 project.json
+dist/
